@@ -1,0 +1,19 @@
+{
+  "name": "Gladihopper Games",
+  "postCreateCommand": "echo 'No app dependencies to install for this static site.'",
+  "forwardPorts": [8080],
+  "postStartCommand": "python3 -m http.server 8080 --directory .",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "remote.autoForwardPorts": true,
+        "remote.portsAttributes": {
+          "8080": {
+            "label": "Gladihopper Games",
+            "onAutoForward": "openBrowser"
+          }
+        }
+      }
+    }
+  }
+}

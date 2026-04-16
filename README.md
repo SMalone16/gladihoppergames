@@ -84,3 +84,10 @@ Typical game page pattern:
 ---
 
 If you want, I can also create a **cleaned-up “getting started for maintainers”** section next (naming conventions, page template checklist, and a safer way to manage the game catalog).
+
+## Run in GitHub Codespaces
+
+1. Open this repository in **GitHub Codespaces**.
+2. Wait for the container to finish starting; the local web server auto-starts.
+3. Open the forwarded port **8080** to view the site.
+4. In GitHub repo settings, enable **Pages** and set the source to **GitHub Actions**.
